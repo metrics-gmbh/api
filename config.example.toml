@@ -1,0 +1,20 @@
+# Metrics GmbH API Configuration Example
+# Copy this file to config.toml and fill in your values
+
+# Server settings
+port = "8080"
+server_id = "metrics-api-01"
+log_level = "info"  # debug, info, warn, error
+
+# NATS connection
+nats_url = "nats://localhost:4222"
+nats_jwt = "eyJ0eXAiOiJKV1QiLC..."   # Your NATS JWT token
+nats_seed = "SUAM..."                 # Your NATS seed
+
+# IP geolocation database (ipinfo.io json file)
+ipinfo_file = "/path/to/ipinfo.json"
+
+# NATS KV bucket names
+account_bucket = "metrics_accounts"
+domain_bucket = "metrics_domains"
+domain_bucket_93days = "metrics_domains93days"
